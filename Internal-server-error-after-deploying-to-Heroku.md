@@ -3,7 +3,7 @@ The app works fine locally and you can get to /api/current_user and see the info
 
 You see the following after running:
 heroku logs
-![](https://imgur.com/a/bbUgteF)
+![command line](https://imgur.com/a/bbUgteF)
 
 
 The fix that worked for me:
